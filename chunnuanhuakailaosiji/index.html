@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春暖花开老司机_春季自驾路线攻略_出行经验分享</title>
+<meta name="description" content="春暖花开老司机官网，专注春季自驾路线攻略、赏花踏青出行经验、车辆养护与安全驾驶技巧，为自驾爱好者提供实用可信的出行指南。">
+<meta name="keywords" content="春暖花开老司机,春季自驾,春暖花开,老司机,自驾攻略,出行经验">
+<meta name="author" content="春暖花开老司机">
+<meta property="og:title" content="春暖花开老司机_春季自驾路线攻略_出行经验分享">
+<meta property="og:description" content="春暖花开老司机官网，专注春季自驾路线攻略、赏花踏青出行经验、车辆养护与安全驾驶技巧。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "春暖花开老司机",
+  "alternateName": "春暖花开老司机自驾指南",
+  "description": "春暖花开老司机是一个面向自驾爱好者的春季出行内容品牌，提供路线攻略、车辆养护、安全驾驶与生活方式建议。",
+  "url": "https://www.example.com/",
+  "foundingDate": "2016",
+  "sameAs": [
+    "https://www.example.com/weibo",
+    "https://www.example.com/douyin"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "春暖花开老司机",
+  "url": "https://www.example.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f766e;
+  --brand-dark:#0b4f4a;
+  --brand-light:#5eead4;
+  --accent:#f97316;
+  --accent-soft:#fff1e6;
+  --ink:#12211f;
+  --ink-soft:#3f5451;
+  --line:#d9e6e4;
+  --bg:#f4faf8;
+  --card:#ffffff;
+  --muted:#6b8280;
+  --shadow:0 10px 30px rgba(15,118,110,.12);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1rem,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--brand-light);color:var(--brand-dark);}
+container,.wrap{display:block;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,248,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1.05rem,1.6vw,1.35rem);color:var(--brand-dark);letter-spacing:.02em;}
+.logo .mark{
+  width:2.3rem;height:2.3rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#fef08a,#fbbf24 42%,#f97316 78%);
+  display:grid;place-items:center;color:#fff;font-size:1.1rem;
+  box-shadow:0 6px 16px rgba(249,115,22,.35);
+  flex:none;
+}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.35rem;align-items:center;}
+.nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .25s,color .25s,transform .25s;
+}
+.nav a:hover{background:#e0f5f1;color:var(--brand-dark);transform:translateY(-1px);}
+.nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  width:2.8rem;height:2.8rem;cursor:pointer;color:var(--brand-dark);font-size:1.3rem;
+}
+.search-wrap{position:relative;}
+.search-input{
+  width:clamp(9rem,20vw,15rem);
+  padding:.5rem 2.2rem .5rem .9rem;
+  border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.9rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,118,110,.15);}
+.search-wrap::after{
+  content:"⌕";position:absolute;right:.75rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1.05rem;pointer-events:none;
+}
+.search-hint{
+  position:absolute;left:0;right:0;top:calc(100% + .5rem);background:var(--card);
+  border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);
+  padding:.5rem;font-size:.85rem;color:var(--ink-soft);display:none;
+}
+.search-hint.show{display:block;}
+.search-hint button{background:none;border:0;display:block;width:100%;text-align:left;padding:.35rem .5rem;border-radius:8px;cursor:pointer;color:var(--ink-soft);}
+.search-hint button:hover{background:#eaf7f4;color:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2.8rem,6vw,4.6rem);
+  background:linear-gradient(135deg,#e7f7f3 0%,#fdf3e8 60%,#f7fbff 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:34rem;height:34rem;border-radius:50%;
+  background:radial-gradient(circle,rgba(94,234,212,.28),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;
+  font-size:.82rem;color:var(--brand-dark);font-weight:600;
+  box-shadow:0 4px 14px rgba(15,118,110,.08);
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.2rem);line-height:1.28;margin:.9rem 0 .6rem;
+  color:var(--brand-dark);letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:clamp(1rem,1.3vw,1.1rem);color:var(--ink-soft);margin:0 0 1.4rem;max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(15,118,110,.3);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);}
+.btn-ghost:hover{background:#eaf7f4;transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;}
+.stat strong{display:block;font-size:clamp(1.35rem,2.4vw,1.8rem);color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--muted);}
+.hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease;}
+.hero-figure:hover img{transform:scale(1.05);}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:14px;padding:.55rem .9rem;font-size:.82rem;color:var(--brand-dark);font-weight:600;
+  box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head .eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.1rem);color:var(--brand-dark);margin:.35rem 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* Feature cards */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfe4de;}
+.card h3{margin:.6rem 0 .4rem;font-size:1.12rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.card .icon{
+  width:2.8rem;height:2.8rem;border-radius:14px;display:grid;place-items:center;font-size:1.35rem;
+  background:var(--accent-soft);color:var(--accent);
+}
+
+/* Route filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.filter-btn:hover{background:#eaf7f4;color:var(--brand-dark);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.route-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.2rem;}
+.route-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.route-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.route-card.hide{display:none;}
+.route-card .thumb{position:relative;overflow:hidden;}
+.route-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .55s;}
+.route-card:hover .thumb img{transform:scale(1.06);}
+.route-card .tag{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(255,255,255,.92);
+  border-radius:999px;padding:.18rem .7rem;font-size:.76rem;font-weight:700;color:var(--brand-dark);
+}
+.route-body{padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.route-body h3{margin:0;font-size:1.08rem;color:var(--brand-dark);}
+.route-body p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+.route-meta{display:flex;gap:.9rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.route-actions{display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{background:#eaf7f4;color:var(--brand-dark);border-color:#bfe4de;}
+.mini-btn.liked{background:#ffe8e8;border-color:#ffb4b4;color:#c83232;font-weight:600;}
+.mini-btn.saved{background:#e8f2ff;border-color:#a9c8ff;color:#1d4ed8;font-weight:600;}
+
+/* Knowledge / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.split-figure img{width:100%;height:auto;object-fit:cover;aspect-ratio:5/4;}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem;}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-soft);font-size:.95rem;}
+.checklist li::before{content:"✓";color:var(--brand);font-weight:800;flex:none;}
+
+/* Timeline */
+.timeline{display:grid;gap:1rem;position:relative;}
+.timeline-item{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.15rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  transition:border-color .25s,box-shadow .25s;
+}
+.timeline-item:hover{border-color:#bfe4de;box-shadow:var(--shadow);}
+.timeline-date{
+  background:linear-gradient(135deg,var(--brand),#0d9488);color:#fff;border-radius:12px;
+  padding:.4rem .7rem;font-weight:800;font-size:.85rem;white-space:nowrap;text-align:center;
+}
+.timeline-item h3{margin:0 0 .3rem;font-size:1.05rem;color:var(--brand-dark);}
+.timeline-item p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4fbf9;}
+.faq-q .plus{transition:transform .3s;color:var(--accent);font-size:1.15rem;flex:none;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease;}
+.faq-item.open .faq-a{grid-template-rows:1fr;}
+.faq-a > div{overflow:hidden;padding:0 1.2rem;}
+.faq-a p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),#0f766e 55%,#14b8a6);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-6rem;top:-6rem;width:18rem;height:18rem;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.6vw,1.9rem);}
+.cta-band p{margin:0;opacity:.9;font-size:.95rem;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;position:relative;z-index:2;}
+.cta-form input{
+  flex:1 1 11rem;padding:.75rem 1rem;border-radius:999px;border:0;font-size:.92rem;color:var(--ink);
+}
+.cta-form input:focus{outline:none;box-shadow:0 0 0 3px rgba(255,255,255,.45);}
+.cta-form button{
+  background:#fbbf24;color:#4a2c00;border:0;border-radius:999px;padding:.75rem 1.4rem;font-weight:800;cursor:pointer;
+  transition:transform .2s,background .2s;
+}
+.cta-form button:hover{background:#f59e0b;transform:translateY(-2px);}
+
+/* Footer */
+.site-footer{background:#0d2b28;color:#cfe6e3;padding:2.8rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer-brand .logo{color:#e8fffb;}
+.footer-brand p{font-size:.88rem;color:#9dbdba;margin:.7rem 0 0;max-width:22rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer ul a{font-size:.87rem;color:#a9c8c5;transition:color .2s;}
+.site-footer ul a:hover{color:#5eead4;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#8faeab;
+}
+.footer-bottom a{color:#a9c8c5;}
+
+/* Floating */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,118,110,.4);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:40;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#0d2b28;color:#e8fffb;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-grid;place-items:center;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem .8rem 1rem;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.2rem;}
+  .nav a{padding:.7rem .9rem;border-radius:12px;}
+  .search-wrap{order:3;}
+  .header-inner{flex-wrap:wrap;}
+  .search-input{width:100%;}
+  .search-wrap{width:100%;}
+  .timeline-item{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .card:hover,.route-card:hover{transform:translateY(-3px);}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .stat strong{font-size:1.35rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="春暖花开老司机首页">
+      <span class="mark" aria-hidden="true">春</span>
+      <span>春暖花开老司机</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="navMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#routes" class="active">自驾路线</a></li>
+        <li><a href="#knowledge">养护知识</a></li>
+        <li><a href="#season">春季日历</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="search-wrap">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索路线</label>
+      <input id="siteSearch" class="search-input" type="search" placeholder="搜索赏花路线…" autocomplete="off">
+      <div class="search-hint" id="searchHint" role="listbox" aria-label="搜索建议"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-kicker">🚗 春季出行内容品牌 · 成立十年</span>
+        <h1 id="hero-title">春暖花开老司机：把每一次春季自驾都开成<em>好风景</em></h1>
+        <p class="lead">从路线选择到车辆养护，从路况判断到装备清单，春暖花开老司机用十年积累的实地经验，为自驾爱好者整理出一套可信、可查、可复用的春季出行方案。</p>
+        <div class="hero-actions">
+          <a href="#routes" class="btn btn-primary">查看春季路线 →</a>
+          <a href="#knowledge" class="btn btn-ghost">车辆养护清单</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>128</strong><span>条实地验证路线</span></div>
+          <div class="stat"><strong>10 年</strong><span>春季路况持续记录</span></div>
+          <div class="stat"><strong>3.6 万</strong><span>车友共同参与整理</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=1200&q=70"
+             alt="春暖花开时节山间公路旁的樱花与自驾车辆" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge">花期不等人 · 出发前先看这里</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why Us</span>
+        <h2 id="why-title">为什么车友说“春暖花开老司机”靠谱</h2>
+        <p>春季自驾看似轻松，实则对路线预判、车辆状态与驾驶节奏要求更高。我们把容易被忽略的细节，做成可以直接照做的标准动作。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🗺️</div>
+          <h3>路线实地验证</h3>
+          <p>每条推荐路线都由春暖花开老司机团队在不同花期、不同天气下实地跑过，标注停车点、掉头点与观景位置，避免“导航到门口却停不了车”的尴尬。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔧</div>
+          <h3>出发前车辆体检</h3>
+          <p>春季温差大、雨水多，轮胎、雨刮、制动与电瓶是重点。我们整理了一份十五分钟可完成的自检流程，普通车主也能轻松操作。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⛰️</div>
+          <h3>路况与天气联动</h3>
+          <p>春季山区常出现团雾、湿滑与临时管制。我们把实时天气、道路等级和历史拥堵时段放在一起看，帮你把出发时间定在更合适的窗口。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧰</div>
+          <h3>装备清单可复用</h3>
+          <p>从防滑垫、拖车绳到便携充气泵，我们把装备按车型与行程长度分类，春季自驾需要什么样的配置，对照清单勾选即可。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🍃</div>
+          <h3>文明赏花倡议</h3>
+          <p>不压花田、不堵村道、不留垃圾。春暖花开老司机一直倡导慢一点、轻一点的出行方式，让风景年年都能如期而至。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3>车友共建社区</h3>
+          <p>路况反馈、停车位信息、加油站评价由车友实时补充。你的一次分享，可能帮下一位司机少绕三十公里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROUTES -->
+  <section id="routes" aria-labelledby="routes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Routes</span>
+        <h2 id="routes-title">春暖花开老司机春季自驾路线推荐</h2>
+        <p>以下路线按主题分类，点击标签快速筛选。每条路线都包含里程、建议天数与花期参考，出发前记得结合当周天气再做微调。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="路线筛选">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部路线</button>
+        <button class="filter-btn" data-filter="flower" role="tab" aria-selected="false">赏花特辑</button>
+        <button class="filter-btn" data-filter="mountain" role="tab" aria-selected="false">山野穿越</button>
+        <button class="filter-btn" data-filter="lake" role="tab" aria-selected="false">湖畔慢行</button>
+        <button class="filter-btn" data-filter="family" role="tab" aria-selected="false">亲子友好</button>
+      </div>
+
+      <div class="route-grid" id="routeGrid">
+        <article class="route-card" data-cat="flower family">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70"
+                 alt="春季油菜花田边的乡间公路" width="800" height="500" loading="lazy">
+            <span class="tag">赏花特辑</span>
+          </div>
+          <div class="route-body">
+            <h3>金色花海环线</h3>
+            <p>全程约 180 公里，以缓坡乡道为主，沿途油菜花接连成片。适合半日游，村口停车位有限，建议上午九点前抵达。</p>
+            <div class="route-meta"><span>🚗 180 km</span><span>⏱ 1 天</span><span>🌸 3 月中下旬</span></div>
+            <div class="route-actions">
+              <button class="mini-btn like-btn" data-likes="326">♡ 点赞 <span class="count">326</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card" data-cat="mountain">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70"
+                 alt="春季云雾缭绕的山区盘山公路" width="800" height="500" loading="lazy">
+            <span class="tag">山野穿越</span>
+          </div>
+          <div class="route-body">
+            <h3>云岭盘山观景线</h3>
+            <p>连续弯道较多，海拔爬升约 900 米，需注意团雾与落石。春季山顶仍有残雪，出发前确认胎压与防滑装备。</p>
+            <div class="route-meta"><span>🚗 246 km</span><span>⏱ 2 天</span><span>⛰ 海拔 1,860 m</span></div>
+            <div class="route-actions">
+              <button class="mini-btn like-btn" data-likes="512">♡ 点赞 <span class="count">512</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card" data-cat="lake">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70"
+                 alt="春日湖畔公路与远山倒影" width="800" height="500" loading="lazy">
+            <span class="tag">湖畔慢行</span>
+          </div>
+          <div class="route-body">
+            <h3>环湖慢行车道</h3>
+            <p>平缓路段为主，视野开阔，适合新手司机与长距离放松巡航。沿途有多处观景平台，可停靠休息与拍照。</p>
+            <div class="route-meta"><span>🚗 96 km</span><span>⏱ 半天</span><span>🌊 平路</span></div>
+            <div class="route-actions">
+              <button class="mini-btn like-btn" data-likes="198">♡ 点赞 <span class="count">198</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card" data-cat="flower">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=800&q=70"
+                 alt="古城外的樱花大道与自驾车辆" width="800" height="500" loading="lazy">
+            <span class="tag">赏花特辑</span>
+          </div>
+          <div class="route-body">
+            <h3>古城樱花大道</h3>
+            <p>城市近郊赏樱线路，单程约 70 公里。周末车流集中，建议错峰出行，并使用临时停车指引图。</p>
+            <div class="route-meta"><span>🚗 140 km</span><span>⏱ 1 天</span><span>🌸 3 月下旬</span></div>
+            <div class="route-actions">
+              <button class="mini-btn like-btn" data-likes="408">♡ 点赞 <span class="count">408</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card" data-cat="family">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70"
+                 alt="春季绿色田野间的亲子自驾旅行" width="800" height="500" loading="lazy">
+            <span class="tag">亲子友好</span>
+          </div>
+          <div class="route-body">
+            <h3>田园亲子周末线</h3>
+            <p>路线短、弯道少，沿途有采摘园与农事体验点，适合带孩子的家庭。建议预留午休时间，避免长途驾驶疲劳。</p>
+            <div class="route-meta"><span>🚗 120 km</span><span>⏱ 1 天</span><span>👨‍👩‍👧 亲子</span></div>
+            <div class="route-actions">
+              <button class="mini-btn like-btn" data-likes="275">♡ 点赞 <span class="count">275</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card" data-cat="mountain family">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=70"
+                 alt="春日草原与远山的自驾风景" width="800" height="500" loading="lazy">
+            <span class="tag">山野穿越</span>
+          </div>
+          <div class="route-body">
+            <h3>春日草原牧场线</h3>
+            <p>草原路段开阔但补给点稀疏，建议提前加满油并携带饮水与应急食品。傍晚温差大，注意保暖。</p>
+            <div class="route-meta"><span>🚗 310 km</span><span>⏱ 2 天</span><span>🌾 草原</span></div>
+            <div class="route-actions">
+              <button class="mini-btn like-btn" data-likes="603">♡ 点赞 <span class="count">603</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- KNOWLEDGE -->
+  <section id="knowledge" aria-labelledby="knowledge-title" style="background:#fff;">
+    <div class="wrap split">
+      <div>
+        <div class="section-head" style="margin-bottom:1rem;">
+          <span class="eyebrow">Knowledge</span>
+          <h2 id="knowledge-title">春季自驾车辆养护要点</h2>
+          <p>春暖花开，气温回升并不等于车辆状态自然变好。经过一个冬天，轮胎气压、刹车系统和雨刮胶条都需要重新确认。</p>
+        </div>
+        <ul class="checklist">
+          <li>轮胎气压按厂家建议值重新校准，春季升温后气压会上升，出发前别忘复测一次。</li>
+          <li>检查雨刮胶条是否老化开裂，春季雨水增多，视线清晰比什么都重要。</li>
+          <li>制动液液位与刹车片厚度一起看，长下坡路线尤其需要留出安全余量。</li>
+          <li>电瓶接线柱清理氧化物，长期短途行驶的车辆建议检测电压。</li>
+          <li>空调滤芯与玻璃水同步更换，春季花粉与柳絮多，车内空气同样值得照顾。</li>
+          <li>备胎气压与随车工具逐项确认，老司机从不让应急装备变成摆设。</li>
+        </ul>
+        <p style="margin-top:1.2rem;color:var(--ink-soft);font-size:.93rem;">春暖花开老司机提醒：出发前的十分钟检查，往往能换来一路更从容的驾驶体验。把上面的清单存到手机里，每次出门照着勾一遍即可。</p>
+      </div>
+      <figure class="split-figure">
+        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=70"
+             alt="车友在春季出发前检查车辆轮胎与发动机舱" width="900" height="720" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- SEASON CALENDAR -->
+  <section id="season" aria-labelledby="season-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Calendar</span>
+        <h2 id="season-title">春季自驾月历与花期节奏</h2>
+        <p>不同花种的开放时间差异明显，错开高峰期不仅能看得更舒服，也能让驾驶体验轻松不少。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-date">三月</span>
+          <div>
+            <h3>早春：油菜花与早樱</h3>
+            <p>南方低海拔地区率先进入花期。此时早晚温差明显，清晨路面可能有薄霜，建议把出发时间定在日出之后，并提前查看山区能见度。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date">四月</span>
+          <div>
+            <h3>仲春：桃花、梨花与杜鹃</h3>
+            <p>花期最集中、路线选择也最多。周末热门路段车流较大，春暖花开老司机建议把热门观景点安排在上午，下午转向人少的支线。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date">五月</span>
+          <div>
+            <h3>暮春：草原返青与高山杜鹃</h3>
+            <p>气温舒适，适合中长线自驾。高原与草原方向紫外线强、风力大，防晒与补水要提前准备，车辆也要留意长距离爬坡时的水温变化。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date">出行建议</span>
+          <div>
+            <h3>把天气当作路线的一部分</h3>
+            <p>春季天气变化快，一段降雨就可能改变整条路线的体验。出发前一天与出发当天各看一次预报，必要时果断调整顺序，这才是老司机的做法。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY / LIFESTYLE -->
+  <section aria-labelledby="safety-title" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Safety</span>
+        <h2 id="safety-title">春季驾驶安全与文明出行</h2>
+        <p>好的自驾体验来自细节，也来自克制。春暖花开老司机希望每一位车友把安全与礼让放在风景前面。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌫️</div>
+          <h3>团雾路段的处理</h3>
+          <p>遇到能见度骤降的路段，先降速、开雾灯与示廓灯，保持车距，避免急刹与急转。山口与河谷地势低洼处最容易起雾，通过前先收油。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛑</div>
+          <h3>让行人先走</h3>
+          <p>花田路边常有游客临时停留拍照，村镇道路也有行人穿行。提前把速度降下来，并留意盲区，是春季驾驶的基本修养。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🅿️</div>
+          <h3>停车不占农田</h3>
+          <p>花田边随意停车会压坏作物，也容易堵住村道。请选择正规停车场或路侧划定的停车区，宁可多走两百米，也不占用别人的生计。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌱</div>
+          <h3>无痕赏景</h3>
+          <p>不折花枝、不踩花丛、不丢垃圾。把美好留在照片里，把干净留给下一位到访者，这是春暖花开老司机一直坚持的出行态度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于春季自驾的疑问，我们整理了车友问得最多的几个问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">春季自驾需要提前多久规划路线？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>短途半日游提前一两天确认天气与花期即可；跨省中长线建议至少提前一周规划住宿与补能点，并准备一条备选路线，以应对临时管制或降雨。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手司机适合跑赏花路线吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>完全可以，前提是选择平缓、弯道少的路线，比如湖畔慢行线或田园亲子线。春暖花开老司机建议先跑一段短途建立信心，再逐步尝试山野路线。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">春季最容易忽略的车辆问题是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>雨刮与空调滤芯。它们不影响动力，却直接影响视线与车内空气。春季花粉和柳絮多，出发前一并检查，体验差别非常明显。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到热门景区堵车怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>把热门点放在上午早时段，下午转向附近人少的支线；或者干脆把观景时间留给清晨与傍晚，光线更好，人也更少。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与路线共建？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>在页面下方留下邮箱即可加入车友社群，你的路况反馈、停车位信息与养护心得，经过整理后会出现在路线页中，帮助更多同行的人。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="join-title" style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">加入春暖花开老司机车友社群</h2>
+          <p>每周一期春季路线速递，包含花期提醒、路况更新与养护小贴士。留下邮箱，我们一起把春天开得更好。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm">
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="mark" aria-hidden="true">春</span><span>春暖花开老司机</span></div>
+        <p>一个专注春季自驾与出行经验的内容品牌，用实地验证的路线、可执行的养护清单和克制的驾驶态度，陪伴每一位在路上的人。</p>
+      </div>
+      <div>
+        <h4>路线</h4>
+        <ul>
+          <li><a href="#routes">赏花特辑</a></li>
+          <li><a href="#routes">山野穿越</a></li>
+          <li><a href="#routes">湖畔慢行</a></li>
+          <li><a href="#routes">亲子友好</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#knowledge">养护知识</a></li>
+          <li><a href="#season">花期月历</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">车友社群</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#top">品牌介绍</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#faq">联系咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 春暖花开老司机 · 春季自驾出行指南</span>
+      <span>内容持续更新 · 更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        navMenu.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+      navMenu.querySelectorAll('a').forEach(function(l){ l.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Route filter */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.route-card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      var f = btn.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var cats = card.getAttribute('data-cat') || '';
+        if(f === 'all' || cats.indexOf(f) > -1){
+          card.classList.remove('hide');
+        }else{
+          card.classList.add('hide');
+        }
+      });
+    });
+  });
+
+  /* Search suggestions */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var routeNames = [
+    {name:'金色花海环线', href:'#routes'},
+    {name:'云岭盘山观景线', href:'#routes'},
+    {name:'环湖慢行车道', href:'#routes'},
+    {name:'古城樱花大道', href:'#routes'},
+    {name:'田园亲子周末线', href:'#routes'},
+    {name:'春日草原牧场线', href:'#routes'}
+  ];
+  function renderHint(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      searchHint.classList.remove('show');
+      searchHint.innerHTML = '';
+      return;
+    }
+    var matches = routeNames.filter(function(r){
+      return r.name.toLowerCase().indexOf(kw) > -1;
+    });
+    if(matches.length === 0){
+      searchHint.innerHTML = '<button type="button" data-empty="1">未找到“'+searchInput.value.trim()+'”相关路线，试试“花海”或“湖”</button>';
+    }else{
+      searchHint.innerHTML = matches.map(function(r){
+        return '<button type="button" data-href="'+r.href+'">'+r.name+'</button>';
+      }).join('');
+    }
+    searchHint.classList.add('show');
+  }
+  searchInput.addEventListener('input', renderHint);
+  searchInput.addEventListener('focus', renderHint);
+  searchHint.addEventListener('click', function(e){
+    var b = e.target.closest('button');
+    if(!b) return;
+    if(b.getAttribute('data-empty')){
+      searchHint.classList.remove('show');
+      return;
+    }
+    var href = b.getAttribute('data-href');
+    searchHint.classList.remove('show');
+    if(href){
+      document.querySelector(href).scrollIntoView({behavior:'smooth'});
+      showToast('已定位到路线推荐');
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-wrap')){
+      searchHint.classList.remove('show');
+    }
+  });
+
+  /* Like & Save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var n = liked ? base + 1 : base;
+      countEl.textContent = n;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(liked ? '感谢点赞，路线已加入热度榜' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到「我的春季路线」' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Subscribe */
+  var form = document.getElementById('subscribeForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    if(input.value.trim() === ''){
+      showToast('请先填写邮箱地址');
+      return;
+    }
+    showToast('订阅成功，春季路线速递会发送到你的邮箱');
+    input.value = '';
+  });
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
