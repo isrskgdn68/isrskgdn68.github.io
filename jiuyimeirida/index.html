@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一每日大赛_九一每日大赛官网_九一每日大赛最新赛程</title>
+<meta name="description" content="九一每日大赛官方网站，提供每日大赛赛程、参赛规则、战队排名、赛事资讯与报名入口，助力选手掌握九一每日大赛最新动态。">
+<meta name="keywords" content="九一每日大赛,九一每日大赛官网,九一每日大赛赛程,九一每日大赛报名">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.jiuyi-daily-arena.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九一每日大赛",
+  "url": "https://www.jiuyi-daily-arena.example/",
+  "description": "九一每日大赛官方网站，每日举办线下与线上赛事，涵盖规则说明、赛程发布、战队排名与报名服务。",
+  "foundingDate": "2019-09-01",
+  "slogan": "每一日，都是新的赛场"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九一每日大赛",
+  "url": "https://www.jiuyi-daily-arena.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiuyi-daily-arena.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b2a4a;
+  --brand-2:#2f6fd0;
+  --accent:#f2a03d;
+  --accent-soft:#ffe9cf;
+  --bg:#f5f7fb;
+  --bg-alt:#eaeff7;
+  --text:#20242d;
+  --muted:#5b6474;
+  --line:#dae1ec;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,42,74,.10);
+  --shadow-sm:0 4px 14px rgba(27,42,74,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+button{font-family:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.5px;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo:hover{text-decoration:none;}
+.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+.main-nav a{
+  color:var(--text);font-weight:600;font-size:.95rem;padding:.35rem .1rem;border-bottom:2px solid transparent;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand-2);border-bottom-color:var(--brand-2);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.header-actions{display:flex;align-items:center;gap:.6rem;}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--bg-alt);border-radius:999px;padding:.3rem .6rem;}
+.search-box input{
+  border:0;background:transparent;padding:.35rem .4rem;font-size:.9rem;width:150px;color:var(--text);outline:none;
+}
+.search-box button{
+  border:0;background:var(--brand-2);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#16233f 0%,#23406f 55%,#2f6fd0 100%);
+  color:#fff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,160,61,.35),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:1;}
+.hero-tag{
+  display:inline-block;background:rgba(242,160,61,.18);border:1px solid rgba(242,160,61,.55);
+  color:#ffd9a5;font-size:.82rem;padding:.28rem .8rem;border-radius:999px;letter-spacing:1px;
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 .9rem;font-weight:800;}
+.hero p{color:#d6e2f7;font-size:1.02rem;max-width:34em;margin:0 0 1.6rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.6rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#231a08;box-shadow:0 8px 22px rgba(242,160,61,.35);}
+.btn-primary:hover{background:#ffb352;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+.hero-media{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16);}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div span{display:block;font-size:1.5rem;font-weight:800;color:#ffc97a;}
+.hero-stats div small{color:#c3d3ee;font-size:.82rem;letter-spacing:.5px;}
+
+/* Section base */
+section{padding:3.6rem 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head .eyebrow{
+  color:var(--brand-2);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .6rem;color:var(--brand);line-height:1.35;}
+.section-head p{color:var(--muted);margin:0;}
+.alt-bg{background:var(--bg-alt);}
+
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd0ee;}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--brand);}
+.card p{color:var(--muted);font-size:.95rem;margin:0;}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:var(--accent-soft);color:#a86412;font-weight:800;font-size:1rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--muted);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.filter-info{font-size:.86rem;color:var(--muted);margin-left:auto;}
+
+/* Match cards */
+.match-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.match-card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.match-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1;}
+.badge{
+  display:inline-block;font-size:.76rem;font-weight:700;padding:.16rem .62rem;border-radius:999px;
+  background:var(--accent-soft);color:#96600f;margin-bottom:.6rem;
+}
+.match-meta{font-size:.84rem;color:var(--muted);margin:.2rem 0 .7rem;display:flex;gap:.8rem;flex-wrap:wrap;}
+.card-actions{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:1rem;border-top:1px dashed var(--line);}
+.icon-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;padding:.34rem .82rem;
+  font-size:.84rem;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.icon-btn.on{background:var(--brand-2);border-color:var(--brand-2);color:#fff;font-weight:700;}
+.icon-btn.fav.on{background:var(--accent);border-color:var(--accent);color:#2a1c03;}
+
+/* Ranking */
+.rank-table{width:100%;border-collapse:collapse;background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);}
+.rank-table th,.rank-table td{padding:.85rem 1rem;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line);}
+.rank-table th{background:var(--brand);color:#fff;font-weight:700;font-size:.86rem;letter-spacing:.5px;}
+.rank-table tbody tr:hover{background:#f2f7ff;}
+.rank-table td:first-child{font-weight:800;color:var(--brand-2);}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+
+/* News list */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.1rem;background:var(--white);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.2s;
+}
+.news-item:hover{border-color:#bcd0ee;box-shadow:var(--shadow-sm);}
+.news-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.news-item h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--brand);}
+.news-item p{margin:0;color:var(--muted);font-size:.92rem;}
+.news-date{font-size:.8rem;color:#8a94a6;letter-spacing:.5px;}
+
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4f8ff;}
+.faq-q span.sym{color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .2s;}
+.faq-item.open .faq-q span.sym{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{margin:0 0 1.1rem;color:var(--muted);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid #c6d6ef;}
+.timeline-item{position:relative;padding:0 0 1.6rem 0;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.95rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--white);box-shadow:0 0 0 2px var(--accent);
+}
+.timeline-item h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand);}
+.timeline-item span{font-size:.82rem;color:var(--brand-2);font-weight:700;}
+.timeline-item p{margin:.3rem 0 0;color:var(--muted);font-size:.93rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#2a4f8f);color:#fff;border-radius:20px;
+  padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .7rem;}
+.cta-band p{color:#cfdcf3;max-width:40rem;margin:0 auto 1.5rem;}
+.cta-band .btn-primary{background:var(--accent);}
+input[type=email]{
+  border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;
+  border-radius:999px;padding:.72rem 1.2rem;font-size:.95rem;min-width:230px;outline:none;
+}
+input[type=email]::placeholder{color:#c3d3ee;}
+.subscribe-row{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;}
+
+/* Footer */
+.site-footer{background:#141d31;color:#b9c6de;padding:3rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .9rem;letter-spacing:.5px;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem;}
+.site-footer a{color:#b9c6de;}
+.site-footer a:hover{color:var(--accent);}
+.footer-brand p{font-size:.9rem;color:#93a3bf;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#7f8ea9;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,24px);opacity:0;pointer-events:none;
+  background:#1b2a4a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-2);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .header-bar{flex-wrap:wrap;}
+  .main-nav{order:3;flex-basis:100%;display:none;border-top:1px solid var(--line);padding-top:.8rem;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.25rem;}
+  .main-nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line);}
+  .nav-toggle{display:inline-block;}
+}
+@media (max-width:768px){
+  section{padding:2.6rem 0;}
+  .hero{padding:3rem 0 3.2rem;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats div span{font-size:1.25rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .news-item img{aspect-ratio:16/9;}
+  .search-box input{width:110px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:2rem 1.2rem;}
+  .filter-info{margin-left:0;flex-basis:100%;}
+}
+@media (max-width:420px){
+  .header-actions{width:100%;}
+  .search-box{flex:1;}
+  .search-box input{flex:1;width:auto;}
+  .logo{font-size:1.05rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="九一每日大赛 首页">
+      <span class="logo-mark" aria-hidden="true">九一</span>
+      九一每日大赛
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">赛事简介</a></li>
+        <li><a href="#schedule">今日赛程</a></li>
+        <li><a href="#rank">战队排名</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#rules">参赛规则</a></li>
+        <li><a href="#join">报名入口</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <label class="visually-hidden" for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索赛事</label>
+        <input id="searchInput" type="search" placeholder="搜索赛程/战队" autocomplete="off">
+        <button type="submit" id="searchBtn">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">9 月 1 日创办 · 每日不间断</span>
+        <h1>九一每日大赛：把每一天都变成值得全力以赴的赛场</h1>
+        <p>九一每日大赛是一档面向普通选手与职业战队同时开放的日常竞技赛事。每天固定时段公布赛题、开放报名、线上对战与线下复盘，全年不间断运行，让排名、积分与成长记录都在同一套体系内沉淀。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#join">立即报名参赛</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日赛程</a>
+        </div>
+        <div class="hero-stats">
+          <div><span>1,286</span><small>年度注册选手</small></div>
+          <div><span>365</span><small>全年开赛场次</small></div>
+          <div><span>42</span><small>合作赛事场馆</small></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="九一每日大赛选手在赛场上专注对战的现场画面" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">About the Arena</div>
+        <h2>关于九一每日大赛</h2>
+        <p>九一每日大赛诞生于 2019 年 9 月 1 日，由一群长期从事竞技赛事运营的教练与裁判共同发起。它最初只是一个周末晚间的小型公开赛，如今已发展为覆盖多项目、多组别的常态化赛事品牌。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>每日一站，节奏稳定</h3>
+          <p>九一每日大赛在每天 19:30 准时开赛，报名在当日 18:00 截止。固定节奏让选手可以按计划训练、复盘与调整，不必为一周只打一场而焦虑。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>公开透明，赛果可查</h3>
+          <p>每场九一每日大赛的对阵表、裁判记录与最终得分都会在赛后两小时内上链存档，选手可在个人页调取本人历年明细，排名争议有据可依。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>分层分组，人人有对手</h3>
+          <p>赛事按水平划分青铜、白银、黄金、王者四个组别，新人首周只进入青铜组，避免被高强度对抗劝退，成长路径清晰可预期。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">04</div>
+          <h3>线下复盘，能力沉淀</h3>
+          <p>每周六，九一每日大赛会开放线下复盘课，由驻场教练讲解本场关键回合，选手当天报名即可免费参加，不限组别。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">05</div>
+          <h3>积分体系，长期可见</h3>
+          <p>九一每日大赛采用连续参与加分机制：连续七天上场可获得额外积分加成，中断则回退到基础倍率，鼓励稳定而非临时突击。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">06</div>
+          <h3>裁判护航，公平优先</h3>
+          <p>每场九一每日大赛至少配置两名持证裁判，争议回合支持选手在赛后 24 小时内申诉，复核结果由第三方技术委员会确认。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Daily Schedule</div>
+        <h2>今日与近期赛程</h2>
+        <p>以下为九一每日大赛近期开放的场次，可按组别筛选。点击卡片上的按钮可复制该场次链接，或标记关心的场次以便开赛前提醒。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="赛程组别筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="青铜">青铜组</button>
+        <button class="chip" data-filter="白银">白银组</button>
+        <button class="chip" data-filter="黄金">黄金组</button>
+        <button class="chip" data-filter="王者">王者组</button>
+        <span class="filter-info" id="filterInfo" aria-live="polite">共 6 场赛事</span>
+      </div>
+
+      <div class="grid grid-3" id="matchGrid">
+        <article class="card match-card" data-group="青铜" data-keywords="青铜 新手 入门 每日大赛">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="九一每日大赛青铜组新人在赛场初次登台的场景" loading="lazy" width="700" height="438">
+          <div class="match-body">
+            <span class="badge">青铜组 · 入门场</span>
+            <h3>青铜组 新人试炼场</h3>
+            <div class="match-meta"><span>今日 19:30</span><span>B 区 3 号台</span></div>
+            <p>专为首次参加九一每日大赛的选手设计，赛题难度低、节奏慢，全程有引导裁判。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="26" aria-pressed="false">赞 26</button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-link="https://www.jiuyi-daily-arena.example/#schedule">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card match-card" data-group="青铜" data-keywords="青铜 双人 组队 每日大赛">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=700&q=70" alt="九一每日大赛双人组队在训练区讨论战术的画面" loading="lazy" width="700" height="438">
+          <div class="match-body">
+            <span class="badge">青铜组 · 组队场</span>
+            <h3>青铜组 双人协作赛</h3>
+            <div class="match-meta"><span>今日 20:40</span><span>线上赛厅</span></div>
+            <p>双人自由组队，可跨周更换搭档。九一每日大赛为此组别设置了专属默契分，长期搭档可累积加成。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="41" aria-pressed="false">赞 41</button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-link="https://www.jiuyi-daily-arena.example/#schedule">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card match-card" data-group="白银" data-keywords="白银 标准 每日大赛 赛程">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=700&q=70" alt="九一每日大赛白银组标准赛进程中选手紧盯屏幕的镜头" loading="lazy" width="700" height="438">
+          <div class="match-body">
+            <span class="badge">白银组 · 标准场</span>
+            <h3>白银组 标准对抗赛</h3>
+            <div class="match-meta"><span>12月4日 19:30</span><span>A 区主台</span></div>
+            <p>九一每日大赛中最常规的场次，单场三局两胜，适合已经完成五次以上参赛记录的选手。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="58" aria-pressed="false">赞 58</button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-link="https://www.jiuyi-daily-arena.example/#schedule">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card match-card" data-group="白银" data-keywords="白银 极限 时间赛 每日大赛">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="九一每日大赛极限时间赛中选手争分夺秒的紧张对决" loading="lazy" width="700" height="438">
+          <div class="match-body">
+            <span class="badge">白银组 · 极限时间赛</span>
+            <h3>白银组 极限时间赛</h3>
+            <div class="match-meta"><span>12月5日 19:30</span><span>线上赛厅</span></div>
+            <p>单局限时进行，九一每日大赛裁判组会在中途加入环境变量，考验选手临场调整能力。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="33" aria-pressed="false">赞 33</button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-link="https://www.jiuyi-daily-arena.example/#schedule">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card match-card" data-group="黄金" data-keywords="黄金 排位 冲分 每日大赛">
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70" alt="九一每日大赛黄金组排位冲分赛中选手的专注神态" loading="lazy" width="700" height="438">
+          <div class="match-body">
+            <span class="badge">黄金组 · 排位冲分</span>
+            <h3>黄金组 排位冲分赛</h3>
+            <div class="match-meta"><span>12月5日 20:40</span><span>A 区主台</span></div>
+            <p>九一每日大赛黄金组的胜负直接关系到赛季段位，单场强度高，建议提前完成热身训练。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="72" aria-pressed="false">赞 72</button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-link="https://www.jiuyi-daily-arena.example/#schedule">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card match-card" data-group="王者" data-keywords="王者 邀请 巅峰 每日大赛">
+          <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=700&q=70" alt="九一每日大赛王者组巅峰邀请赛的舞台与灯光效果" loading="lazy" width="700" height="438">
+          <div class="match-body">
+            <span class="badge">王者组 · 巅峰邀请</span>
+            <h3>王者组 巅峰邀请赛</h3>
+            <div class="match-meta"><span>12月6日 19:30</span><span>中心舞台</span></div>
+            <p>由九一每日大赛组委会定向邀请的顶尖对决，开放观众席，线上同步直播并配备即时解说。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="118" aria-pressed="false">赞 118</button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-link="https://www.jiuyi-daily-arena.example/#schedule">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranking -->
+  <section id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Season Ranking</div>
+        <h2>2026 赛季战队排名</h2>
+        <p>排名依据九一每日大赛积分体系计算，包含胜场、连续出勤与裁判评分三项权重。数据更新至 2026 年 12 月 3 日。</p>
+      </div>
+      <div class="table-scroll">
+        <table class="rank-table">
+          <caption class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">九一每日大赛2026赛季战队排名</caption>
+          <thead>
+            <tr>
+              <th scope="col">名次</th>
+              <th scope="col">战队</th>
+              <th scope="col">组别</th>
+              <th scope="col">出勤</th>
+              <th scope="col">积分</th>
+              <th scope="col">近况</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>北岸青岚</td><td>王者</td><td>312 场</td><td>8,942</td><td>六连胜</td></tr>
+            <tr><td>2</td><td>临江九号</td><td>王者</td><td>298 场</td><td>8,615</td><td>四连胜</td></tr>
+            <tr><td>3</td><td>长夜同行</td><td>黄金</td><td>286 场</td><td>8,201</td><td>两连胜</td></tr>
+            <tr><td>4</td><td>云下七人</td><td>黄金</td><td>271 场</td><td>7,884</td><td>一胜一负</td></tr>
+            <tr><td>5</td><td>拾光小队</td><td>白银</td><td>259 场</td><td>7,530</td><td>三连胜</td></tr>
+            <tr><td>6</td><td>南屿风信</td><td>白银</td><td>244 场</td><td>7,218</td><td>一轮休</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Arena News</div>
+        <h2>九一每日大赛赛事资讯</h2>
+        <p>来自赛场一线的时间线记录与赛况点评，帮助你了解九一每日大赛近期发生的变化与后续安排。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=400&q=70" alt="九一每日大赛新赛季赛制发布会现场" loading="lazy" width="400" height="300">
+            <div>
+              <div class="news-date">2026-12-03</div>
+              <h3>九一每日大赛 2026 冬季赛制微调说明</h3>
+              <p>自 12 月 10 日起，九一每日大赛白银组与黄金组之间将新增「升降卡」机制：连续三场白银组获得前二即可申请升组，黄金组连续五场末位则回退白银组。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=400&q=70" alt="九一每日大赛线下复盘课中教练讲解关键回合" loading="lazy" width="400" height="300">
+            <div>
+              <div class="news-date">2026-12-01</div>
+              <h3>周六复盘课扩至两场，九一每日大赛开放预约</h3>
+              <p>因近期报名人数增长，九一每日大赛将周六线下复盘课由一场扩充为上午、下午两场，每场限 40 人，选手可在报名页自行选择时段。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1603481546238-4872404150c0?auto=format&fit=crop&w=400&q=70" alt="九一每日大赛裁判组审议申诉记录的工作场景" loading="lazy" width="400" height="300">
+            <div>
+              <div class="news-date">2026-11-27</div>
+              <h3>裁判组公布十一月申诉复核数据</h3>
+              <p>十一月九一每日大赛共受理申诉 63 件，其中 11 件获得改判。复核显示争议集中在极限时间赛的环境变量判定环节，相关规则已在赛前说明中补充示例。</p>
+            </div>
+          </article>
+        </div>
+
+        <div>
+          <div class="timeline" aria-label="赛事时间线">
+            <div class="timeline-item">
+              <span>2026.12.03</span>
+              <h3>青铜组新人试炼场开赛</h3>
+              <p>九一每日大赛当日首场为青铜组新人场，报名通道 18:00 关闭，未完成实名登记的选手需提前补录信息。</p>
+            </div>
+            <div class="timeline-item">
+              <span>2026.12.06</span>
+              <h3>王者组巅峰邀请赛</h3>
+              <p>中心舞台开启观众席预约，线上同步直播。九一每日大赛组委会将在赛前公布双方阵容与解说名单。</p>
+            </div>
+            <div class="timeline-item">
+              <span>2026.12.10</span>
+              <h3>冬季赛制正式切换</h3>
+              <p>升降卡机制上线，同时九一每日大赛积分倍率中「连续出勤」权重由 15% 提升至 20%。</p>
+            </div>
+            <div class="timeline-item">
+              <span>2026.12.20</span>
+              <h3>年度总积分结算日</h3>
+              <p>九一每日大赛年度榜单封榜，前五十名选手将获得下一赛季的免预约参赛资格。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rules -->
+  <section id="rules">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Rules &amp; FAQ</div>
+        <h2>参赛规则与常见问题</h2>
+        <p>九一每日大赛的规则以公开、简明为原则。以下内容覆盖报名资格、赛前准备与争议处理，未能解答的问题可通过页面底部联系方式咨询。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <h3 style="color:var(--brand);margin-top:0;">核心规则速览</h3>
+          <p>参与九一每日大赛需完成实名登记，登记后可跨组别报名，但同一自然日内仅可参加两场。赛前 15 分钟须完成签到，逾期视为弃权且不计入出勤。</p>
+          <p>比赛过程中，选手不得使用未经申报的辅助工具。九一每日大赛提供统一设备租赁，若选择自带设备，需在赛前接受现场检测。</p>
+          <p>每场比赛结果由裁判组现场确认，选手需在确认后签字。如对判定存疑，可在赛后 24 小时内提交申诉，逾期不再受理。</p>
+          <p>积分计算方面，九一每日大赛以「单场得分 × 组别系数 + 连续出勤加成」的方式累计，组别系数由青铜至王者依次递增，确保高水平对抗获得合理回报。</p>
+        </div>
+        <div>
+          <h3 style="color:var(--brand);margin-top:0;">常见问题</h3>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">如何报名参加九一每日大赛？<span class="sym" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>在页面底部报名入口填写姓名、组别与期望场次即可。报名成功后系统会分配参赛编号，凭编号在开赛前签到。首次参赛需额外上传身份证明。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">我只有一个人，能参加组队场吗？<span class="sym" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>可以。九一每日大赛每场组队赛前都会开设临时配对区，未组队的选手可在配对区登记，由裁判根据水平相近原则现场撮合。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">参赛是否需要缴纳费用？<span class="sym" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>九一每日大赛常规场次对所有已登记选手免费开放。仅王者组巅峰邀请赛与个别主题特别场可能收取场务费用，具体以当日赛程公告为准。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">积分会清零吗？<span class="sym" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>不会。九一每日大赛积分按赛季累计，年度结算日会归档历史数据并重新起算新赛季，但选手的历史积分与排名永久保留在个人页面中。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">如何查看自己参加过的场次记录？<span class="sym" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>使用参赛编号登录个人页，可查看历次对阵、得分、裁判评语与申诉处理结果。九一每日大赛所有记录保存期限为十年。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" class="alt-bg">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>加入九一每日大赛，让每一场都为成长加分</h2>
+        <p>留下你的邮箱，我们会把次日九一每日大赛的场次表、报名截止时间与复盘课安排发送给你。也可以直接点击下方按钮前往报名页面完成登记。</p>
+        <form class="subscribe-row" id="subForm">
+          <label for="emailInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅赛程提醒</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team / editorial -->
+  <section id="team">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">People of the Arena</div>
+        <h2>九一每日大赛背后的运营团队</h2>
+        <p>赛事的稳定运行依赖一群长期驻场的教练、裁判与运营人员。他们决定每一场九一每日大赛的题目、节奏与判定标准。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=70" alt="九一每日大赛主裁沈元在场边记录比赛结果" loading="lazy" width="400" height="300" style="border-radius:10px;margin-bottom:.9rem;aspect-ratio:4/3;object-fit:cover;">
+          <h3>沈元 · 主裁</h3>
+          <p>从业十二年，负责九一每日大赛黄金组及以上场次的最终判定，也是规则修订的主要执笔人。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=70" alt="九一每日大赛驻场教练林知夏在复盘课上讲解战术" loading="lazy" width="400" height="300" style="border-radius:10px;margin-bottom:.9rem;aspect-ratio:4/3;object-fit:cover;">
+          <h3>林知夏 · 驻场教练</h3>
+          <p>主理周六线下复盘课，擅长把复杂回合拆成可练习的单元，深受青铜组与白银组选手欢迎。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=70" alt="九一每日大赛赛程统筹周屹在后台核对当日场次" loading="lazy" width="400" height="300" style="border-radius:10px;margin-bottom:.9rem;aspect-ratio:4/3;object-fit:cover;">
+          <h3>周屹 · 赛程统筹</h3>
+          <p>负责每日排期与场地协调，确保九一每日大赛的场次不冲突、裁判不重复执裁。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=70" alt="九一每日大赛选手服务主管许澄在登记处协助新人报名" loading="lazy" width="400" height="300" style="border-radius:10px;margin-bottom:.9rem;aspect-ratio:4/3;object-fit:cover;">
+          <h3>许澄 · 选手服务</h3>
+          <p>处理报名咨询与申诉跟进，是九一每日大赛与选手之间最直接的一条沟通通道。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>九一每日大赛</h3>
+        <p>每一天一场，每一场都算数。九一每日大赛持续为普通选手提供公平、稳定、可积累的竞技舞台。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">赛事简介</a></li>
+          <li><a href="#schedule">今日赛程</a></li>
+          <li><a href="#rank">战队排名</a></li>
+          <li><a href="#news">赛事资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参赛服务</h3>
+        <ul>
+          <li><a href="#rules">参赛规则</a></li>
+          <li><a href="#join">报名入口</a></li>
+          <li><a href="#schedule">场次筛选</a></li>
+          <li><a href="#team">运营团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>报名咨询：service@jiuyi-daily-arena.example</li>
+          <li>裁判申诉：referee@jiuyi-daily-arena.example</li>
+          <li>场地合作：partner@jiuyi-daily-arena.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一每日大赛 · 保留所有权利</span>
+      <span>赛事信息以现场公告为准 · 数据更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 1024){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // Filter chips
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#matchGrid .match-card');
+  var filterInfo = document.getElementById('filterInfo');
+  function applyFilter(group){
+    var visible = 0;
+    cards.forEach(function(c){
+      var ok = (group === 'all' || c.dataset.group === group);
+      c.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    filterInfo.textContent = '共 ' + visible + ' 场赛事';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  // Search filter
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var allCards = document.querySelectorAll('#matchGrid .match-card');
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      applyFilter(document.querySelector('#filterBar .chip.is-active').dataset.filter);
+      return;
+    }
+    var found = 0;
+    allCards.forEach(function(c){
+      var text = (c.dataset.keywords || '') + ' ' + c.textContent;
+      var ok = text.indexOf(q) !== -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) found++;
+    });
+    filterInfo.textContent = found > 0 ? ('搜索“' + q + '”找到 ' + found + ' 场赛事') : ('未找到与“' + q + '”相关的赛事，请更换关键词');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ doSearch(); }
+  });
+
+  // Like / Fav
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count,10);
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = (on ? '已赞 ' : '赞 ') + (on ? base + 1 : base);
+      showToast(on ? '感谢点赞，九一每日大赛已记录你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏，开赛前将提醒你' : '已取消收藏');
+    });
+  });
+
+  // Copy link
+  document.querySelectorAll('.icon-btn.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.dataset.link || window.location.href;
+      var done = function(){ showToast('场次链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ fallbackCopy(link, done); });
+      } else {
+        fallbackCopy(link, done);
+      }
+    });
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); } catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // Subscribe
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput');
+    if(email.checkValidity()){
+      showToast('订阅成功，明日赛程表将发送至 ' + email.value);
+      email.value = '';
+    } else {
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+    }
+  });
+
+  // Back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
